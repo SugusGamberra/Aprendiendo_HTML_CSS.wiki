@@ -1,4 +1,4 @@
-# ☕ Bienvenido a Aprendiendo HTML y CSS! ![HTML5 Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff&style=for-the-badge) [![CSS Badge](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff&style=for-the-badge)] 🚀
+# ☕ Bienvenido a Aprendiendo HTML y CSS! ![HTML5 Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff&style=for-the-badge) ![CSS Badge](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff&style=for-the-badge) 🚀
 
 Vamos a aprender a crear webs usando HTML y CSS, nivel muy basiquito pero se pueden hacer cosas wapardas! :P
 
